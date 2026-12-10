@@ -10,6 +10,10 @@
  */
 
 const SHEET_NAME = "RSVP Responses";
+// The Google Sheet to write to. Needed when the script was created from script.google.com
+// (not via Extensions > Apps Script inside the sheet). It is the long ID in the sheet's URL:
+// docs.google.com/spreadsheets/d/<THIS_PART>/edit
+const SPREADSHEET_ID = "17fWPa_MxaL8edP4B1Sgn3sDeyPASFPO43KPoZ8JAVyc";
 // TODO: replace with the email address that should receive RSVP notifications.
 const NOTIFY_EMAIL = "YOUR_EMAIL_HERE@example.com";
 
@@ -46,7 +50,7 @@ function doGet(e) {
 }
 
 function getOrCreateSheet_() {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const ss = SpreadsheetApp.getActiveSpreadsheet() || SpreadsheetApp.openById(SPREADSHEET_ID);
   let sheet = ss.getSheetByName(SHEET_NAME);
   if (!sheet) {
     sheet = ss.insertSheet(SHEET_NAME);
@@ -72,4 +76,12 @@ function sendNotificationEmail_(data) {
     "Submitted: " + new Date().toLocaleString();
 
   MailApp.sendEmail(NOTIFY_EMAIL, subject, body);
+}
+
+// Run this once from the editor (select testRsvp > Run) to confirm rows are written
+// and to grant the permissions the script needs.
+function testRsvp() {
+  doPost({ postData: { contents: JSON.stringify({
+    name: "Test Guest", phone: "+910000000000", guests: "1", attending: "yes", message: "Test row"
+  }) } });
 }

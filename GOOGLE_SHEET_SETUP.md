@@ -53,3 +53,9 @@ It's free and uses only your own Google account — no third-party service.
 - The site also keeps a local backup copy of RSVPs in the visitor's browser (`localStorage`), purely as a fallback if their internet drops mid-submit.
 - To change the notification email, edit the `NOTIFY_EMAIL` constant near the top of `Code.gs` and redeploy.
 - The local backup key in the browser is `da_rsvp_list`.
+
+## Troubleshooting
+- Run `testRsvp` once in the Apps Script editor — a "Test Guest" row should appear in the "RSVP Responses" tab.
+- If you created the script outside the sheet, make sure `SPREADSHEET_ID` in `Code.gs` is your sheet's ID.
+- After editing the script use Deploy → Manage deployments → pencil → New version → Deploy (the URL stays the same). A brand-new deployment gives a new URL that must be pasted into `RSVP_ENDPOINT`.
+- Open the `/exec` URL in a browser: it should say "RSVP endpoint is live."
