@@ -34,7 +34,7 @@
   
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Great+Vibes&family=Poppins:wght@200;300;400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Parisienne&family=Poppins:wght@200;300;400;500;600&display=swap"
     rel="stylesheet">
 
   <style>
@@ -89,7 +89,7 @@
     }
 
     .script {
-      font-family: 'Great Vibes', cursive;
+      font-family: 'Parisienne', cursive;
     }
 
     a {
@@ -2127,7 +2127,7 @@
       }
 
       .hero-names {
-        font-size: clamp(38px, 12.5vw, 90px);
+        font-size: clamp(34px, 10.8vw, 90px);
       }
 
       .monogram {
@@ -2310,6 +2310,24 @@
       #location .location-card { padding: 24px 0; }
       .loc-map .map-embed { height: 300px; }
       .loc-name { font-size: 25px; }
+    }
+
+    /* Two-photo gallery: simple two-column grid */
+    .photo-wall,
+    .photo-wall-stage .photo-wall {
+      columns: auto;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: clamp(18px, 3vw, 40px);
+      align-items: start;
+      max-width: 860px;
+      margin-inline: auto;
+    }
+    .photo-wall .photo-card { display: block; margin: 0; }
+    .photo-wall .photo-card:nth-child(2) { margin-top: clamp(24px, 5vw, 70px); }
+    @media (max-width:520px) {
+      .photo-wall, .photo-wall-stage .photo-wall { grid-template-columns: 1fr; }
+      .photo-wall .photo-card:nth-child(2) { margin-top: 0; }
     }
   </style>
 </head>
@@ -2546,7 +2564,7 @@
               <div class="photo-card__inner">
                 <div class="photo-card__paper">
                   <img loading="lazy" decoding="async" src="gallery/gallery-01.jpg" style="object-position:50% 22%;"
-                    alt="Dashrath and Avani in matching black and white outfits">
+                    alt="Dashrath and Avani sitting together on a bench in matching black and white outfits">
                 </div>
               </div>
             </figure>
@@ -2554,26 +2572,8 @@
               style="--rot:2.4deg;--nudge-y:-8px;--drift-delay:0.5s;" onclick="openLightbox(1)">
               <div class="photo-card__inner">
                 <div class="photo-card__paper">
-                  <img loading="lazy" decoding="async" src="gallery/gallery-02.jpg" style="object-position:50% 30%;"
-                    alt="Dashrath and Avani in blue and green traditional outfits">
-                </div>
-              </div>
-            </figure>
-            <figure class="photo-card photo-card--md photo-tile" data-enter="left" data-speed="0.05"
-              style="--rot:-1.8deg;--nudge-y:8px;--drift-delay:1s;" onclick="openLightbox(2)">
-              <div class="photo-card__inner">
-                <div class="photo-card__paper">
-                  <img loading="lazy" decoding="async" src="gallery/gallery-03.jpg" style="object-position:50% 30%;"
-                    alt="Dashrath and Avani seated together on a sofa at their engagement">
-                </div>
-              </div>
-            </figure>
-            <figure class="photo-card photo-card--lg photo-tile" data-enter="right" data-speed="-0.05"
-              style="--rot:2.8deg;--nudge-y:-10px;--drift-delay:1.5s;" onclick="openLightbox(3)">
-              <div class="photo-card__inner">
-                <div class="photo-card__paper">
-                  <img loading="lazy" decoding="async" src="gallery/gallery-04.jpg" style="object-position:50% 45%;"
-                    alt="Close-up of the couple's engagement rings with henna">
+                  <img loading="lazy" decoding="async" src="gallery/gallery-02.jpg" style="object-position:50% 25%;"
+                    alt="Dashrath and Avani laughing together on a lounge chair">
                 </div>
               </div>
             </figure>
