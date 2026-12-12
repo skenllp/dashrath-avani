@@ -2329,6 +2329,43 @@
       .photo-wall, .photo-wall-stage .photo-wall { grid-template-columns: 1fr; }
       .photo-wall .photo-card:nth-child(2) { margin-top: 0; }
     }
+
+    /* ===== Legibility ===== */
+    .eyebrow { color: #8E6A1E; font-weight: 500; }
+    .scratch-reveal .eyebrow { color: inherit; }
+    .scratch-hint { color: #6b5a3a; font-size: 12px; }
+
+    #hero .monogram {
+      color: #F6E7BC; font-weight: 500; font-size: clamp(13px, 3.4vw, 17px);
+      letter-spacing: clamp(3px, 1.2vw, 7px);
+      text-shadow: 0 2px 14px rgba(0, 0, 0, .9), 0 0 3px rgba(0, 0, 0, .7);
+    }
+    #hero .hero-names {
+      text-shadow: 0 3px 22px rgba(0, 0, 0, .85), 0 0 3px rgba(0, 0, 0, .6);
+    }
+    #hero .hero-names .amp {
+      color: #F6E7BC; font-size: .6em; opacity: 1;
+      text-shadow: 0 2px 14px rgba(0, 0, 0, .85);
+    }
+    #hero .hero-sub {
+      color: #FFFDF8; font-weight: 500;
+      text-shadow: 0 2px 14px rgba(0, 0, 0, .9), 0 0 3px rgba(0, 0, 0, .7);
+    }
+    #hero .hero-day { color: #F6E7BC; font-weight: 500; text-shadow: 0 2px 12px rgba(0, 0, 0, .9); }
+    #hero .scroll-cue { color: #FFFDF8; text-shadow: 0 2px 10px rgba(0, 0, 0, .9); }
+
+    #intro-savedate .names-sm { color: #3b4527; font-size: clamp(40px, 9vw, 64px); }
+    #intro-savedate .couple-copy p { color: #3A2F22; font-weight: 500; }
+
+    .footer-content .thank {
+      color: #F6E7BC; font-weight: 500;
+      text-shadow: 0 2px 14px rgba(0, 0, 0, .9), 0 0 3px rgba(0, 0, 0, .7);
+    }
+    .footer-content h2 { text-shadow: 0 2px 18px rgba(0, 0, 0, .85); }
+    .footer-content .fnote { color: #FFF6DD; font-weight: 500; text-shadow: 0 2px 12px rgba(0, 0, 0, .9); }
+    .footer-content .best { color: #F6E7BC; text-shadow: 0 2px 12px rgba(0, 0, 0, .9); }
+    .footer-content .fnames { text-shadow: 0 3px 20px rgba(0, 0, 0, .85); font-size: clamp(34px, 9.6vw, 84px); white-space: nowrap; }
+    .footer-content .fdate { text-shadow: 0 2px 14px rgba(0, 0, 0, .9); font-weight: 500; }
   </style>
 </head>
 
@@ -2364,7 +2401,7 @@
       <div class="bg-layer" id="hero-bg" style="--photo:url('hero-bg.jpg');">
       </div>
       <div class="veil"
-        style="background:linear-gradient(180deg, rgba(18,12,7,0.08) 0%, rgba(18,12,7,0.12) 34%, rgba(18,12,7,0.55) 52%, rgba(18,12,7,0.78) 70%, rgba(18,12,7,0.85) 100%);">
+        style="background:linear-gradient(180deg, rgba(18,12,7,0.06) 0%, rgba(18,12,7,0.10) 30%, rgba(18,12,7,0.62) 50%, rgba(18,12,7,0.84) 66%, rgba(18,12,7,0.9) 100%);">
       </div>
       <div class="bg-content">
         <div class="monogram">Together with our families</div>
@@ -2382,7 +2419,7 @@
       <div class="bg-layer" id="couple-bg" style="--photo:url('couple-bg.jpg');background-position:50% 32%;"></div>
       <div class="light-rays"></div>
       <div class="veil"
-        style="background:linear-gradient(180deg, rgba(255,251,243,0.42) 0%, rgba(250,243,228,0.8) 34%, rgba(244,235,218,0.9) 100%);">
+        style="background:linear-gradient(180deg, rgba(255,251,243,0.62) 0%, rgba(250,243,228,0.9) 26%, rgba(244,235,218,0.95) 100%);">
       </div>
       <div class="bg-content">
         <div class="eyebrow">Save The Date</div>
@@ -2698,7 +2735,7 @@
     <section id="footer-section" class="section bg-section">
       <div class="bg-layer" id="footer-bg" style="background-image:url('footer-bg.jpg');background-position:50% 40%;animation-duration:34s;"></div>
       <div class="veil"
-        style="background:linear-gradient(180deg, rgba(30,18,10,0.45), rgba(30,18,10,0.68) 40%, rgba(20,12,6,0.82));">
+        style="background:linear-gradient(180deg, rgba(30,18,10,0.6), rgba(30,18,10,0.78) 40%, rgba(20,12,6,0.9));">
       </div>
       <div id="lantern-field"></div>
       <div class="bg-content footer-content">
